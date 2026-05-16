@@ -1,0 +1,8 @@
+{
+  "name": "shortmovieshooting",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/replySwarm.test.mjs"
+  }
+}
